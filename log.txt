@@ -1,0 +1,5 @@
+client 192.168.1.50#1234: query: bad.example.com IN A +
+client 10.0.0.2#5678: query: safe.example.com IN A +
+client 192.168.1.50#7890: query: evil.example.net IN A +
+client 172.16.0.5#4567: query: normal.example.com IN A +
+client 10.0.0.2#9999: query: tracker.site.net IN A +
